@@ -1,4 +1,4 @@
-import 'jogos.dart';
+import 'jogo.dart';
 
 class CatalogoRepository {
   final List<Jogo> jogos = [];
@@ -9,11 +9,13 @@ class CatalogoRepository {
 
   Jogo buscarPorId(String id) {
     return jogos.firstWhere(
-      (jogo) => jogo.titulo == id,
+      (jogo) => jogo.id == id,
     );
   }
 
   bool existe(String id) {
-    return jogos.any((jogo) => jogo.id != id);
+    return jogos.any(
+      (jogo) => jogo.id == id,
+    );
   }
 }

@@ -1,15 +1,12 @@
 import 'package:test/test.dart';
 
-import '../lib/jogo.dart';
-import '../lib/catalogo_repository.dart';
-import '../lib/carrinho.dart';
+import 'package:desafio_integracao_dart/carrinho.dart';
+import 'package:desafio_integracao_dart/catalogo_repository.dart';
+import 'package:desafio_integracao_dart/jogo.dart';
 
 void main() {
-
   test('Jogo encontrado no catálogo pode ser adicionado ao carrinho', () {
-
-    final catalogo =
-        CatalogoRepository();
+    final catalogo = CatalogoRepository();
 
     catalogo.adicionar(
       Jogo(
@@ -19,13 +16,11 @@ void main() {
       ),
     );
 
-    final jogo =
-        catalogo.buscarPorId(
-          'RPG01',
-        );
+    final jogo = catalogo.buscarPorId('RPG01');
 
-    final carrinho =
-        Carrinho();
+    final carrinho = Carrinho();
+
+    expect(jogo, isNotNull);
 
     carrinho.adicionar(jogo);
 

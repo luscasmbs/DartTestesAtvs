@@ -9,7 +9,7 @@ class Usuario {
     required this.id,
     required this.nome,
     required this.email,
-    required String saldo,
+    required this.saldo,
     this.autenticado = false,
   });
 

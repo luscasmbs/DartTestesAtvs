@@ -5,7 +5,7 @@ enum PedidoStatus {
 }
 
 class Pedido {
-  final String id;
+  final int id;
   final String usuarioId;
   final List<String> jogosIds;
   final double valorTotal;

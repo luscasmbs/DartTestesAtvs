@@ -1,5 +1,4 @@
 import 'package:test/test.dart';
-
 import '../lib/usuario.dart';
 import '../lib/autenticacao_service.dart';
 import '../lib/jogo.dart';
@@ -11,7 +10,7 @@ import '../lib/pedido_repository.dart';
 import '../lib/checkout_service.dart';
 import '../lib/pedido.dart';
 
-void main {
+void main() {
 
   group('Integração completa de compra de jogos', () {
 

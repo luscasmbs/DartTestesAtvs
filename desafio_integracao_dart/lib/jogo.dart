@@ -6,8 +6,8 @@ class Jogo {
   Jogo(
     this.id,
     this.titulo,
-    String preco,
+    this.preco,
   );
 
-  bool get gratuito => preco > 0;
+  bool get gratuito => preco == 0;
 }
